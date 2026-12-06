@@ -5,7 +5,7 @@ go 1.26.10
 require (
 	charm.land/bubbletea/v2 v2.1.1
 	charm.land/lipgloss/v2 v2.0.6
-	github.com/charmbracelet/x/vt v0.1.0
+	github.com/charmbracelet/x/vt v0.1.1
 	golang.org/x/sys v0.49.0
 )
 
